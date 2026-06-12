@@ -1,0 +1,31 @@
+# === polymath-os ===
+# 這個 repo 主要是設定/文件(commands / agents / skills / hooks / prompts),
+# 沒有 build 產物,主要排除 OS 雜物、編輯器設定與秘密。
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 編輯器 / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 秘密 / 憑證(絕不進 git)
+.env
+.env.*
+*.key
+*.pem
+secrets/
+**/credentials*.json
+
+# Claude Code 本機覆寫(個人機器設定,不版控)
+.claude/settings.local.json
+
+# 套件 / 暫存(若日後加腳本)
+node_modules/
+__pycache__/
+*.log
